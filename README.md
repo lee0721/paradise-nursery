@@ -1,4 +1,4 @@
-# Paradise Nursery React Front-End
+# e-plantShopping (Paradise Nursery React Front-End)
 
 This repository contains the frontend for the Paradise Nursery shopping app and the practice Conference Expense Planner.
 

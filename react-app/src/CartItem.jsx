@@ -4,11 +4,13 @@ import Navbar from "./Navbar";
 import { removeItem, selectItems, selectCount, selectTotal, updateQuantity } from "./CartSlice";
 import "./App.css";
 
+const calculateTotalAmount = (items) => items.reduce((sum, item) => sum + item.quantity * item.price, 0);
+
 const CartItem = () => {
   const dispatch = useDispatch();
   const items = useSelector(selectItems);
   const totalCount = useSelector(selectCount);
-  const totalCost = useSelector(selectTotal);
+  const totalCost = calculateTotalAmount(items);
 
   const handleIncrement = (id, quantity) => dispatch(updateQuantity({ id, quantity: quantity + 1 }));
   const handleDecrement = (id, quantity) => dispatch(updateQuantity({ id, quantity: quantity - 1 }));
