@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paradise Nursery | Products</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="products">
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo-dot"></span>
+      <span class="brand-name">Paradise Nursery</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Browse Plants</a>
+      <a class="cart-link" href="cart.html" aria-label="Shopping cart">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-count" aria-live="polite">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <header class="page-header" id="categories">
+      <div>
+        <p class="eyebrow">Browse</p>
+        <h1>Houseplants for every corner</h1>
+        <p class="lede">Choose from curated categories. Add to cart to build your indoor oasis.</p>
+      </div>
+    </header>
+
+    <div id="product-grid" class="product-grid" aria-live="polite">
+      <!-- Products injected by script.js -->
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

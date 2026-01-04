@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conference Expense Planner | Build your plan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo-dot"></span>
+      <span>SummitSphere</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="#rooms">Rooms</a>
+      <a href="#addons">Add-ons</a>
+      <a href="#meals">Meals</a>
+      <button class="button" id="show-details">Show Details</button>
+    </nav>
+  </header>
+
+  <main>
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Planner</p>
+        <h1>Build your conference budget</h1>
+        <p class="lede">Select venue rooms, AV add-ons, and meals. Use Show Details to see a full cost breakdown.</p>
+      </div>
+      <div class="summary" aria-live="polite">
+        <div class="pill">Items <strong id="summary-items">0</strong></div>
+        <div class="pill">Estimated total <strong id="summary-total">$0.00</strong></div>
+      </div>
+    </header>
+
+    <section id="rooms" class="section">
+      <h2>Room Selection</h2>
+      <p>Choose the mix of rooms your event requires.</p>
+      <div class="grid" id="room-list"></div>
+    </section>
+
+    <section id="addons" class="section">
+      <h2>Add-ons</h2>
+      <p>Audio/visual and presentation equipment.</p>
+      <div class="grid" id="addon-list"></div>
+    </section>
+
+    <section id="meals" class="section">
+      <h2>Meals</h2>
+      <p>Enter headcount for each meal type.</p>
+      <div class="grid" id="meal-list"></div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modal-title">Expense details</h3>
+        <button class="button" id="close-modal">Close</button>
+      </div>
+      <div class="modal-body">
+        <table>
+          <thead>
+            <tr><th>Item</th><th>Unit cost</th><th>Quantity</th><th>Subtotal</th></tr>
+          </thead>
+          <tbody id="detail-rows"></tbody>
+          <tfoot>
+            <tr><td colspan="3">Total</td><td id="detail-total">$0.00</td></tr>
+          </tfoot>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">Updated</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

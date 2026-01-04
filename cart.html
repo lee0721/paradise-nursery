@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paradise Nursery | Cart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="cart">
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo-dot"></span>
+      <span class="brand-name">Paradise Nursery</span>
+    </div>
+    <nav class="nav">
+      <a href="products.html">Browse Plants</a>
+      <a href="index.html">Home</a>
+      <a class="cart-link active" href="cart.html" aria-label="Shopping cart">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-count" aria-live="polite">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Your Picks</p>
+        <h1>Shopping Cart</h1>
+        <p class="lede">Review your plants, adjust quantities, and get ready for delivery.</p>
+      </div>
+      <div class="cart-summary" aria-live="polite">
+        <div class="summary-row">
+          <span>Total items</span>
+          <strong id="summary-count">0</strong>
+        </div>
+        <div class="summary-row">
+          <span>Total cost</span>
+          <strong id="summary-total">$0.00</strong>
+        </div>
+      </div>
+    </header>
+
+    <section id="cart-items" class="cart-items" aria-live="polite">
+      <!-- Items injected by script.js -->
+    </section>
+
+    <div class="cart-actions">
+      <a class="button ghost" href="products.html">Continue Shopping</a>
+      <button class="button primary" id="checkout-btn">Checkout</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
